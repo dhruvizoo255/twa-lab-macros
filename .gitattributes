@@ -1,0 +1,7 @@
+# CST's macro editor on Windows expects CRLF line endings
+*.mcr text eol=crlf
+*.md  text eol=lf
+*.py  text eol=lf
+*.yml text eol=lf
+.gitignore text eol=lf
+*.mcr linguist-language=VBA

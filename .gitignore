@@ -1,0 +1,41 @@
+# ---- CST Studio Suite project files and results -------------------------
+*.cst
+*.cst.bak
+*.lok
+*.log
+*.mcr.bak
+# CST keeps each project's data in a folder next to the .cst file
+*/Model/
+*/Result/
+*/Temp/
+*/DC/
+*/E3D/
+*/M3D/
+*/S3D/
+*/Cache/
+Model/
+Result/
+Temp/
+Cache/
+*.sig
+*.rex
+*.stl
+*.sat
+*.s1p
+*.s2p
+*.ffs
+# macro text reports are written next to the saved project
+*[Rr]eport*.txt
+# ---- lab records of other students: do not publish ----------------------
+records/
+*.pdf
+# ---- Python / editors / OS ----------------------------------------------
+__pycache__/
+*.pyc
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+desktop.ini
+*.zip
